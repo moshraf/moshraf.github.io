@@ -12,11 +12,14 @@ I'm a **GIS and Data Analyst** with a background in geology, coal exploration an
 
 When I moved into data analytics, I built my skills in Python, SQL, dashboards and automation while keeping GIS active alongside them. My work brings together field experience, spatial analysis and data analytics, with a consistent focus on data quality and clear communication. I completed a Graduate Diploma in Data Science at Western Sydney University in 2026, and I'm now studying a Graduate Certificate in Geospatial Intelligence at Curtin University.
 
-Today I design interactive dashboards, build automated data pipelines, and apply spatial analysis where location genuinely changes the answer — turning raw, messy data into insights an organisation can actually act on.
+Today I apply spatial analysis where location genuinely changes the answer, design interactive dashboards and build automated data pipelines — turning raw, messy data into insights an organisation can actually act on.
 
 ---
 
 ## What I Deliver
+
+**Geospatial Analysis**  
+Carry out spatial analysis and mapping in ArcGIS Pro and QGIS, including network analysis, location-allocation, geostatistical interpolation and cartography, and combine GIS insights with business intelligence to support planning and location-based decision-making.
 
 **Data Visualisation & Business Intelligence**  
 Design interactive Tableau and Power BI dashboards to track KPIs, marketing campaigns, R&D investments, and operational performance.
@@ -27,18 +30,15 @@ Conduct customer segmentation, trend analysis, and competitive intelligence to s
 **Workflow Automation**  
 Build Python, SQL and VBA pipelines that automate reporting processes and reduce manual work.
 
-**Geospatial Analysis**  
-Combine GIS insights with business intelligence to support operational planning, demographic analysis, and location-based decision-making.
-
 ---
 
 ## Key Achievements
 
+- Delivered GIS analysis and spatial visualisations supporting operational and R&D planning  
+- Streamlined geospatial workflows with automated data preparation scripts  
 - Developed dashboards tracking social media metrics and marketing performance across multiple channels  
 - Automated reporting workflows to reduce manual processing time  
-- Delivered GIS analysis and spatial visualisations supporting operational and R&D planning  
-- Integrated diverse data sources (SQL, Oracle, Teradata, Google Cloud Platform) into unified reporting systems  
-- Streamlined geospatial workflows with automated data preparation scripts
+- Integrated diverse data sources (SQL, Oracle, Teradata, Google Cloud Platform) into unified reporting systems
 
 ---
 
@@ -74,9 +74,9 @@ This diverse experience—from field geology to data visualisation—enables me 
 
 ## Technical Toolkit
 
+**GIS & Spatial Analysis:** ArcGIS Pro, QGIS, PostgreSQL, GeoPandas, spatial data processing  
 **Data Visualisation:** Tableau, Power BI, Advanced Excel  
 **Programming & Data:** Python (Pandas, NumPy, GeoPandas), SQL, VBA  
-**GIS & Spatial Analysis:** ArcGIS Pro, QGIS, PostgreSQL, GeoPandas, spatial data processing  
 **Cloud & Tools:** Google Cloud Platform, Git, Power Query, ETL automation
 
 ---
