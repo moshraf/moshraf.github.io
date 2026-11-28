@@ -2,13 +2,11 @@ Moshraf Hossain:
   name        : "Moshraf Hossain"
   bio         : "GIS and Data Analyst · Spatial analysis and data quality · Geology background"
   avatar      : "/assets/images/Moshraf_Hossain.jpg"
+  location    : "Sydney, Australia"
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
       url: "mailto:mmoshraf@gmail.com"
-    - label: "Website"
-      icon: "fas fa-fw fa-link"
-      url: "https://moshraf.github.io"
     - label: "Résumé"
       icon: "fas fa-fw fa-file-pdf"
       url: "/assets/resume/moshraf_hossain_resume.pdf"
@@ -18,4 +16,3 @@ Moshraf Hossain:
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/moshrafhossain/"
- 
