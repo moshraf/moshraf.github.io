@@ -1,12 +1,10 @@
 ---
 layout: archive
-title: About
+title: About Me
 permalink: /about/
 author: Moshraf Hossain
 author_profile: true
 ---
-
-# Hi! I'm Moshraf Hossain
 
 I'm a **GIS and Data Analyst** with a background in geology, coal exploration and geotechnical laboratory testing. Working with coordinate-based field data showed me that where something happens often explains why it matters, and that instinct still shapes how I approach data.
 
