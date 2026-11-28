@@ -1,7 +1,7 @@
 ---
 layout: posts
 title:  "Healthcare Insights"
-date:   2023-07-01 16:13:27 -0500
+date:   2025-01-06
 tags: [sql]
 author_profile: true
 author: Moshraf Hossain
