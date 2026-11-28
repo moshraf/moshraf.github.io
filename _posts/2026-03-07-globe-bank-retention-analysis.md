@@ -82,7 +82,7 @@ I built a **four-stage Python analysis pipeline** that transforms raw customer d
 **Techniques used:**
 
 1. **Correlation Analysis** — Total_Trans_Ct, Total_Trans_Amt, and Trans_Freq_Ratio predict retention; Months_Inactive_12_mon and Contacts_Count_12_mon predict churn  
-2. **Churn by Demographics** — Platinum card holders and lower-income segments churn more; single customers slightly more than married  
+2. **Churn by Demographics** — Platinum card holders churn most (25.0%); differences across gender, income, education and marital status are smaller (13.5%–21.1%)  
 3. **Statistical Comparisons** — Welch's t-tests with Cohen's d for numeric features  
 4. **Random Forest Feature Importance**  
 
@@ -90,13 +90,21 @@ I built a **four-stage Python analysis pipeline** that transforms raw customer d
 
 | Rank | Feature | Importance |
 |------|--------|-----------|
-| 1 | Total_Trans_Ct | Highest |
-| 2 | Total_Trans_Amt | High |
-| 3 | Total_Ct_Chng_Q4_Q1 | High |
-| 4 | Total_Amt_Chng_Q4_Q1 | Medium-High |
-| 5 | Months_Inactive_12_mon | Medium-High |
+| 1 | Total_Trans_Amt | 17.7% |
+| 2 | Total_Trans_Ct | 14.5% |
+| 3 | Total_Ct_Chng_Q4_Q1 | 11.2% |
+| 4 | Total_Revolving_Bal | 10.5% |
+| 5 | Total_Relationship_Count | 7.5% |
 
 **Insight:** Transaction behaviour dominates churn prediction over demographics.
+
+![Top 10 churn drivers from Random Forest feature importance](/assets/images/globe-bank/04_top_churn_drivers.png)
+
+*Transaction amount, transaction count and the Q4–Q1 change in transaction count are the three strongest predictors, together accounting for 43.4% of the model's feature importance.*
+
+![Top 10 features by effect size (Cohen's d), churned vs retained customers](https://raw.githubusercontent.com/moshraf/globe-bank-retention-analysis/main/outputs/figures/03_effect_size.png)
+
+*Total transaction count shows the largest difference between the groups (Cohen's d about −1.1, higher in retained customers), while contact frequency and inactivity are higher among churned customers.*
 
 ---
 
@@ -157,7 +165,7 @@ globe-bank-retention-analysis/
 | HIGH 🔴 | Inactive customers churn | Implement 60-day inactivity alerts with personal outreach |
 | MEDIUM 🟠 | Fewer bank products | Cross-sell complementary products to single-product customers |
 | MEDIUM 🟠 | High contact frequency | Flag customers with 3+ contacts in 12 months for proactive satisfaction review |
-| LOW 🟡 | Lower income segments | Review product-market fit and offer tailored entry-level cards |
+| LOW 🟡 | Platinum card holders churn most (25.0%) | Review card benefits and product fit for Platinum holders |
 
 ---
 
