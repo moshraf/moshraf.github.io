@@ -4,15 +4,19 @@ layout: archive
 
 {{ content }}
 
+{% comment %} Display names for tags (the tags themselves stay lowercase in each project file) {% endcomment %}
+{% assign tag_names = "gis:GIS|power-bi:Power BI|python:Python|sql:SQL" | split: "|" %}
 
 <ul class="taxonomy__index">
     {% assign sorted_tags = site.tags | sort %}
     {% for tag in sorted_tags %}
     {% assign cat_tags = tag[1] | where: "categories", "work" | sort %}
     {% if cat_tags != empty %}
+    {% assign tag_label = tag[0] %}
+    {% for pair in tag_names %}{% assign kv = pair | split: ":" %}{% if kv[0] == tag[0] %}{% assign tag_label = kv[1] %}{% endif %}{% endfor %}
     <li>
         <a href="#{{ tag[0] | slugify }}">
-            <strong>{{ tag[0] }}</strong> <span class="taxonomy__count">{{ i }}</span>
+            <strong>{{ tag_label }}</strong>
         </a>
     </li>
     {% endif %}
@@ -23,8 +27,10 @@ layout: archive
 {% for tag in sorted_tags %}
 {% assign cat_tags = tag[1] | where: "categories", "work" | sort %}
 {% if cat_tags != empty %}
+{% assign tag_label = tag[0] %}
+{% for pair in tag_names %}{% assign kv = pair | split: ":" %}{% if kv[0] == tag[0] %}{% assign tag_label = kv[1] %}{% endif %}{% endfor %}
 <section id="{{ tag[0] | slugify | downcase }}" class="taxonomy__section">
-    <h2 class="archive__subtitle">{{ tag[0] }}</h2>
+    <h2 class="archive__subtitle">{{ tag_label }}</h2>
     <div class="entries-{{ entries_layout }}">
         {% for post in tag.last %}
         {% include archive-single.html type=entries_layout %}
