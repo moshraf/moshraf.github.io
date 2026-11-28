@@ -8,6 +8,7 @@ author: Moshraf Hossain
 categories: work
 highlight_home: true
 tagline: "Uncovering Patterns in Healthcare Data"
+excerpt: "SQL analysis of a hospital database covering patient demographics, hospital stays, outpatient visits, lab results and risk factors to support hospital operations and patient care."
 header:
   overlay_image: https://plus.unsplash.com/premium_photo-1682130157004-057c137d96d5?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8aG9zcGl0YWx8ZW58MHx8MHx8fDA%3D
   teaser: https://plus.unsplash.com/premium_photo-1682130157004-057c137d96d5?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8aG9zcGl0YWx8ZW58MHx8MHx8fDA%3D
