@@ -5,7 +5,7 @@ author_profile: true
 ---
 
 
-# Hi! I'm Moshraf Hossain
+# Hi, I'm Moshraf Hossain
 
 I'm a **GIS and Data Analyst** who turns complex data into clear maps, meaningful insights and practical solutions. My background in geology, coal exploration and geotechnical laboratory testing gives me a grounded perspective on data, from how it is collected to the decisions it supports.
 
